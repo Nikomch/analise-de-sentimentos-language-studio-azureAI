@@ -1,6 +1,6 @@
 # analise-de-sentimentos-language-studio-azureAI
 
-Inserção de texto de teste:
+Texto inserido:
 
   1. Estou muito satisfeito com o serviço! Tudo foi rápido e eficiente.
   
